@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/mani070707/Coding-Cache/tree/master/0572-subtree-of-another-tree) |
 | [0733-flood-fill](https://github.com/mani070707/Coding-Cache/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/mani070707/Coding-Cache/tree/master/0778-swim-in-rising-water) |
+| [0785-is-graph-bipartite](https://github.com/mani070707/Coding-Cache/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/mani070707/Coding-Cache/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/mani070707/Coding-Cache/tree/master/1020-number-of-enclaves) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mani070707/Coding-Cache/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/mani070707/Coding-Cache/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/mani070707/Coding-Cache/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/mani070707/Coding-Cache/tree/master/0778-swim-in-rising-water) |
+| [0785-is-graph-bipartite](https://github.com/mani070707/Coding-Cache/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/mani070707/Coding-Cache/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/mani070707/Coding-Cache/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/mani070707/Coding-Cache/tree/master/1020-number-of-enclaves) |
@@ -463,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/mani070707/Coding-Cache/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/mani070707/Coding-Cache/tree/master/0200-number-of-islands) |
 | [0778-swim-in-rising-water](https://github.com/mani070707/Coding-Cache/tree/master/0778-swim-in-rising-water) |
+| [0785-is-graph-bipartite](https://github.com/mani070707/Coding-Cache/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/mani070707/Coding-Cache/tree/master/1020-number-of-enclaves) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/mani070707/Coding-Cache/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mani070707/Coding-Cache/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -533,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/mani070707/Coding-Cache/tree/master/0207-course-schedule) |
+| [0785-is-graph-bipartite](https://github.com/mani070707/Coding-Cache/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/mani070707/Coding-Cache/tree/master/0802-find-eventual-safe-states) |
 ## Topological Sort
 |  |
@@ -633,4 +637,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/mani070707/Coding-Cache/tree/master/1201-ugly-number-iii) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/mani070707/Coding-Cache/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/mani070707/Coding-Cache/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
